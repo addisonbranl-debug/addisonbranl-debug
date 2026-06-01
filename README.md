@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Brandon Addison 👋
 
-<!--
-**addisonbranl-debug/addisonbranl-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science graduate from Case Western Reserve University.
 
-Here are some ideas to get you started:
+## Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Full-Stack Development
+- Frontend Engineering
+- Mobile Development
+- AI-Enhanced Applications
+- Computer Vision
+
+## Featured Projects
+
+### JournalPalace
+AI-powered iOS journaling application built with SwiftUI, SwiftData, and Generative AI.
+
+### MemeticLink
+Computer vision-powered meme matching platform built with React, Flask, and MongoDB.
+
+### Recipe OCR
+OCR-powered full-stack application that extracts structured recipe data from social media images.
+
+## Technologies
+
+Java • Python • JavaScript • Swift • SQL
+
+React • Flask • Spring Boot • SwiftUI
+
+MongoDB • PostgreSQL • SwiftData
